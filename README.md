@@ -21,6 +21,3 @@ Then visit `http://localhost:8000`. No build step, backend, API key, or package 
 
 Templates are suggestions only: they do not add grades or create academic records. Enter grades yourself and save the semester to include it in your history.
 
-## Data and OCR
-
-Records are stored in this browser on this device. Export a JSON backup periodically; clearing browser data may remove saved records. Scanning/OCR is not included in this version and is planned for v0.2.
